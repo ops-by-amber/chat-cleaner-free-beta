@@ -2,6 +2,8 @@
 
 **Supported:** desktop Google Chrome and the current ChatGPT website. **Price:** free.
 
+> **Safety review in progress:** use ChatGPT’s native controls for important conversations. Do not use bulk deletion until an updated build has passed the release checks. Test only with disposable conversations.
+
 ### Download and install
 
 1. Download **[Chat Cleaner Free Beta v1.6.1](https://github.com/ops-by-amber/chat-cleaner-free-beta/raw/refs/heads/main/downloads/chat-cleaner-free-beta-v1.6.1.zip)** from the public repository. This is the updated ZIP with the custom GPT checkbox fix.
@@ -19,7 +21,7 @@ The ZIP must be **extracted** before selecting Load unpacked. Keep the extracted
 
 ### How to use it
 
-Check conversations in the ChatGPT sidebar, optionally filter by title, then choose **Archive** or **Delete**. Review the confirmation and follow the deletion prompt. A batch stops on unrecognized menus or confirmation dialogs. **Never blindly retry the entire previous batch** after an error: verify which chats remain.
+Check conversations in the ChatGPT sidebar, optionally filter by title, then choose **Archive** or **Delete**. Review the confirmation and follow the deletion prompt. The extension is designed to stop on unrecognized menus or confirmation dialogs, but the existing beta is undergoing further safety review. **Never blindly retry the entire previous batch** after an error: verify which chats remain.
 
 To view older chats, scroll within the *left sidebar*, not the main chat window. Content and historical date filtering require you to import your ChatGPT `conversations.json` export locally.
 
