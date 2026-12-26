@@ -1,6 +1,8 @@
 # Chat Cleaner Free Beta — Privacy information
 
-**Beta v1.6.0 · Updated November 2026**
+**Current public download: v1.6.1 · Documentation updated December 2026**
+
+The v1.6.1 manifest identifies the installed package correctly. Its optional feedback payload may still report v1.6.0 because the embedded feedback version was not updated. This documentation clarification does not change the installed extension.
 
 The extension runs on `chatgpt.com` to display selection checkboxes, title filters, and archive/delete controls.
 
