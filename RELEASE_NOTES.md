@@ -1,4 +1,14 @@
-# Chat Cleaner Free Beta v1.6.0
+# Public beta release notes
+
+## v1.6.1 — current downloadable package
+
+- Supports standard ChatGPT conversation links and additional custom GPT conversation route variants.
+- The manifest is version 1.6.1; the embedded optional feedback version remains 1.6.0.
+- Download remains the existing package. An updated safety-reviewed release is not yet available.
+
+**Safety review in progress:** use native ChatGPT controls for important conversations. Do not use bulk deletion until the revised build is verified. Test with disposable examples only. Removing a row from the sidebar does not establish server-side deletion.
+
+## v1.6.0 — historical beta
 
 **Free, unpacked Chrome extension.** This is a public beta, not a Chrome Web Store installation.
 
